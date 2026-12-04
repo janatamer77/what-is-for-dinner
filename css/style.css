@@ -1,0 +1,397 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+}
+::selection{
+    background-color: #F54900;
+    color: #FFFFFF;
+}
+.navbar-toggler{
+    box-shadow: none;
+    border: none;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-toggler i:hover{
+    color: #E7000B;
+}
+.my-nav{
+    border-bottom: 2px solid #f8ead7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.title{
+/* font-size: 24px; */
+font-size: 18px;
+font-weight: 700;
+line-height: 32px;
+color: #101828;
+}
+.my-nav .p{
+/* font-size: 14px; */
+line-height: 16px;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: #6a7282;
+}
+.navbar-brand  i{
+    width: 50px;
+    height: 50px;
+    background-color: #FE4723;
+}
+.nav-item i{
+    color: #4A5565;
+}
+.nav-item i:hover{
+    color: #F54900;
+}
+.nav-img{
+    width: 40px;
+    height: 40px;
+    border: 2px solid #FFB86A;
+}
+.navbar-nav{
+        align-items: start;
+    }
+
+
+/* ! Card */
+.card-recipe{
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    border: 2px solid #f8ead7;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                0 8px 10px -6px rgba(0, 0, 0, 0.1);
+
+}
+.food-img{
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+.food-img img{
+    /* width: 470px;
+    height: 750px ; */
+    border-top-left-radius: 20px ;
+    border-bottom-left-radius:20px ;
+}
+.badge{
+    top: 10px;
+    left: 20px;
+}
+.reviews{
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: #6a7282;
+}
+.rate{
+    font-size: 18px;
+font-weight: 700;
+line-height: 24px;
+color: #101828;
+}
+.info{
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+
+}
+.orange{
+    color: #F54900;
+    font-size: 21px;
+
+}
+.red{
+    color:#FB2C36 ;
+    font-size: 21px;
+
+}
+.blue{
+    color: #2B7FFF;
+    font-size: 21px;
+}
+.span-1{
+    background-color:#DBFCE7 ;
+    color:#178F48 ;
+}
+.span-2{
+    background-color:#DBEAFE ;
+    color:#1447E6 ;
+}
+h3{
+font-size: 24px;
+font-weight: 700;
+line-height: 32px;
+/* font-size: 36px;
+line-height: 40px; */
+color: #101828;
+}
+.h3 .p-description{
+/* font-size: 18px;
+line-height: 28px; */
+font-size: 12px;
+font-weight: 400;
+line-height: 20px;
+color: #4a5565;
+}
+.h3 i{
+    background-color:#FFFAEC ;
+    color: #F54900;
+    font-size: 15px;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    transition: all 0.3s;
+
+}
+.h3 i:hover{
+    background-color: #FFD6A7;
+    transition: all 0.3s;
+}
+.p{
+font-size: 19px;
+line-height: 28px;
+color: #4a5565;
+}
+.card-info{
+    border-bottom: 1px solid #ececec;
+}
+.repeat-btn{
+    background: linear-gradient(to right ,#FF6900 ,#f3070f);
+    transition: all 0.4s;
+
+}
+.repeat-btn:hover{
+    background: linear-gradient(to right ,#e56001,#dc040b) ;
+    transform: scale(1.03);
+    transition: all 0.4s;
+}
+
+
+
+.card-info .nav-tabs {
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.card-info .nav-link {
+  font-weight: 600;
+  border: none;
+    padding: 0.75rem 0.7rem;
+    font-size: 13px;
+  /* padding: 1.125rem 1.5rem; */
+  margin-bottom: -1px;
+  border-radius: 0;
+  background-color: transparent;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.card-info .nav-item span,
+.card-info .nav-item i{
+    color:  #878f9a;
+}
+.card-info .nav-item:hover i,
+.card-info .nav-item:hover span{
+  color: #364153;
+  border-bottom:0px !important;
+}
+
+.card-info .nav-link.active i,
+.card-info .nav-link.active span{
+  color: #f54a00;
+}
+.card-info .nav-link.active{
+    background-color: transparent;
+    border-bottom: 2px solid #f54a00;
+}
+
+
+
+
+.ingredient{
+    background-color: #FFF9EC;
+}
+.ingredient .content .badge{
+    background-color: #FF6900;
+    width: 23px;
+    height: 23px;
+}
+.ingredient span{
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+color: #364153;
+}
+
+.instruction .content .badge {
+    background-color: #FF6900 ;
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+}
+.nutrition .info-card{
+    background-color: #F9FAFB;
+    width: fit-content;
+}
+.nutrition .calories{
+    background-color:#FFEDD4 ;
+    color:#F54900 ;
+    width: 40px;
+    height:40px;
+}
+.nutrition .protein{
+    background-color: #DBEAFE;
+    color:#155DFC ;
+    width: 40px;
+    height:40px;
+}
+.nutrition .carb{
+    background-color: #FEF9C2;
+    color: #D08700;
+    width: 40px;
+    height:40px;
+}
+.nutrition .fat{
+    background-color: #FFE2E2;
+    color: #E7000B;
+    width: 40px;
+    height:40px;
+}
+.nutrition .fiber{
+    background-color:#DBFCE7 ;
+    color:#00A63E ;
+    width: 40px;
+    height:40px;
+}
+.nutrition .sodium{
+    background-color:#FCE7F3 ;
+    color: #E60076;
+    width: 40px;
+    height:40px;
+}
+.nutrition .num{
+font-size: 13px;
+font-weight: 700;
+line-height: 24px;
+color: #101828;
+}
+
+.tips .true{
+    width: 20px;
+    height: 20px;
+    background-color:#E17100;
+}
+
+.tips .card-tips{
+    background-color:#FFFBEB;
+    border-left: 4px solid #FFB900;
+}
+
+
+.card-error {
+    background-color: #FEF2F2;
+    border-left: 4px solid #FB2C36;
+}
+
+.card-error .error {
+    color: #FB2C36;
+}
+
+.card-error .error-title {
+    color: #991B1B;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.card-error .error-desc {
+    color: #EF4444;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.food-content {
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #FFE2E2 #fff;
+}
+.tab-content {
+    height: 350px;
+    overflow-y: auto;
+}
+.card-info .nav-tabs {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #FFE2E2 #fff;
+}
+.card-recipe {
+    height: auto;
+    overflow: hidden;
+}
+.food-img {
+    height: 400px;
+    overflow: hidden;
+}
+.food-content {
+    height: auto;
+    overflow-y: visible;
+}
+
+
+
+
+
+
+
+/* ! Media Queries */
+@media screen and (min-width:768px) {
+    .title{
+        font-size: 24px;
+    }
+    .my-nav .p{
+        font-size: 14px;
+    }
+    h3{
+        font-size: 36px;
+        line-height: 40px;
+    }
+    .h3 .p-description{
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .card-info .nav-link {
+        font-size: 16px;
+        padding: 1.125rem 1.5rem;
+    }
+    .nutrition .num{
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .card-recipe {
+        height: 750px;
+    }
+    .food-img {
+        height: 750px;
+    }
+    .food-content {
+        height: 100%;
+        overflow-y: auto;
+    }
+}
+
+
+@media screen and (min-width:992px) {
+    .navbar-nav{
+        align-items: center;
+    }
+    .nav-span{
+        display: none;
+    }
+}
+
+
+
+
+

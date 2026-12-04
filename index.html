@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ! Nav Bar  -->
+    <nav class="my-nav navbar navbar-expand-lg bg-white p-2 mb-5">
+      <div class="container">
+        <div class="navbar-brand d-flex align-items-center gap-2">
+          <i class="fa fa-utensils text-white p-3 rounded-circle"></i>
+          <div class="d-flex flex-column">
+            <span class="title">What's For Dinner</span>
+            <span class="p">Your daily meal inspiration </span>
+          </div>
+        </div>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-4 mt-sm-3 mt-lg-0">
+            <li class="nav-item">
+              <i class="fa fa-bookmark"></i>
+              <span class="nav-span">Saved Recipes</span>
+            </li>
+            <li class="nav-item">
+              <i class="fa fa-clock-rotate-left"></i>
+              <span class="nav-span">Recent</span>
+            </li>
+            <li class="nav-item">
+              <i class="fa fa-gear"></i>
+              <span class="nav-span">Setting</span>
+            </li>
+            <li class="nav-item">
+              <img
+                class="rounded-circle nav-img"
+                src="./assets/images/avatar-4.jpg"
+                alt=" person"
+              />
+              <span class="nav-span">Profile</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="mt-5 mb-5">
+        <div class="container">
+          <div id="recipeData" class="row card-recipe px-0"></div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
